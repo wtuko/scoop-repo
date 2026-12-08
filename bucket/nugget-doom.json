@@ -1,6 +1,6 @@
 {
     "version": "6.1.0",
-    "description": "Doom source port forked from Woof with additional features",
+    "description": "Doom source port forked from Woof! with additional features",
     "homepage": "https://github.com/MrAlaux/Nugget-Doom",
     "license": "GPL-2.0",
     "notes": [
@@ -18,12 +18,12 @@
         "64bit": {
             "url": "https://github.com/MrAlaux/Nugget-Doom/releases/download/nugget-doom-6.1.0/Nugget-Doom-6.1.0-win64.zip",
             "hash": "b7084d242985818da75622fcd2c6b7cc728ce1eb120d7fb77905ae902a8ccbcb",
-            "extract_dir": "Nugget Doom-6.1.0-win64"
+            "extract_dir": "Nugget-Doom-6.1.0-win64"
         },
         "32bit": {
             "url": "https://github.com/MrAlaux/Nugget-Doom/releases/download/nugget-doom-6.1.0/Nugget-Doom-6.1.0-win32.zip",
             "hash": "7b60f69ce1f2dceecc9581898e504dd76ab63b6f79aac50f30fe9c4f1d4de437",
-            "extract_dir": "Nugget Doom-6.1.0-win32"
+            "extract_dir": "Nugget-Doom-6.1.0-win32"
         }
     },
     "pre_install": [
@@ -57,11 +57,11 @@
         "architecture": {
             "64bit": {
                 "url": "https://github.com/MrAlaux/Nugget-Doom/releases/download/nugget-doom-$version/Nugget-Doom-$version-win64.zip",
-                "extract_dir": "Nugget Doom-$version-win64"
+                "extract_dir": "Nugget-Doom-$version-win64"
             },
             "32bit": {
                 "url": "https://github.com/MrAlaux/Nugget-Doom/releases/download/nugget-doom-$version/Nugget-Doom-$version-win32.zip",
-                "extract_dir": "Nugget Doom-$version-win32"
+                "extract_dir": "Nugget-Doom-$version-win32"
             }
         }
     }
