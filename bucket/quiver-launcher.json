@@ -1,10 +1,10 @@
 {
-    "version": "4.3.0-beta.3",
+    "version": "4.3.0",
     "description": "A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases.",
     "homepage": "https://quiverlauncher.com/",
     "license": "MIT",
-    "url": "https://github.com/tgeorgiadis/quiver-launcher/releases/download/v4.3.0-beta.3/QuiverLauncher-win-Portable.zip",
-    "hash": "1adc499d96ed221958844d676bd7a3497093d5dbb29ff25c0b7adbc443e1916d",
+    "url": "https://github.com/tgeorgiadis/quiver-launcher/releases/download/v4.3.0/QuiverLauncher-win-Portable.zip",
+    "hash": "222c48ae19853a6b5e8582537bc56ca01cb526d9e699cb94664b5fda2e06c3e8",
     "shortcuts": [
         [
             "QuiverLauncher.exe",
