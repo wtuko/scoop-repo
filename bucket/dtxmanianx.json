@@ -18,10 +18,6 @@
         [
             "DTXManiaNX.exe",
             "DTXManiaNX"
-        ],
-        [
-            "DTXCreator.exe",
-            "DTXCreator"
         ]
     ],
     "persist": "Config.ini",
