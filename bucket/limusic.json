@@ -1,0 +1,21 @@
+{
+    "version": "1.5.0",
+    "description": "Feature-rich native desktop YouTube Music client.",
+    "homepage": "https://limusic.app",
+    "license": "GPL-3.0-only",
+    "url": "https://github.com/SimoHypers/limusic/releases/download/v1.5.0/limusic_1.5.0_x64_en-US.msi",
+    "hash": "7204e5f4eaae33e8cfe42f0641d88537feefe380d0617698b63ebbccbbee32a1",
+    "extract_dir": "PFiles\\limusic",
+    "shortcuts": [
+        [
+            "limusic-app.exe",
+            "Limusic"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/SimoHypers/limusic"
+    },
+    "autoupdate": {
+        "url": "https://github.com/SimoHypers/limusic/releases/download/v$version/limusic_$version_x64_en-US.msi"
+    }
+}
