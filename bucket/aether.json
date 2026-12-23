@@ -1,0 +1,24 @@
+{
+    "version": "1.7.1",
+    "description": "Toolkit for Steam libraries that installs Lua scripts and manifests, manages backups and versions, and adds online features.",
+    "homepage": "https://github.com/michelegoku3/Aether",
+    "license": "Unknown",
+    "url": "https://github.com/michelegoku3/Aether/releases/download/desk-1.7.1/AetherDesk-1.7.1.zip",
+    "hash": "0e341910715af71cf18483f1a03384b751d5162661cce1a4085c423645137c6a",
+    "extract_dir": "AetherDesk",
+    "shortcuts": [
+        [
+            "AetherDesk.exe",
+            "AetherDesk"
+        ]
+    ],
+    "persist": "AetherData",
+    "checkver": {
+        "github": "https://api.github.com/repos/michelegoku3/Aether/releases",
+        "jsonpath": "$[?(@.tag_name =~ /^desk-/)].tag_name",
+        "regex": "desk-([\\d.]+)"
+    },
+    "autoupdate": {
+        "url": "https://github.com/michelegoku3/Aether/releases/download/desk-$version/AetherDesk-$version.zip"
+    }
+}
